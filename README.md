@@ -5,12 +5,12 @@
 </picture>
 </p>
 
-<p align="center"><b>Zeki Lök</b> · Full-stack &amp; ML · Software developer and machine learning student. I build full-stack apps and train models that solve real problems.</p>
+
 <p align="center"><a href="https://lokzeki.dev/"><img src="./assets/links/website.svg" alt="lokzeki.dev" height="28"></a> <a href="mailto:lokzeki@gmail.com"><img src="./assets/links/email.svg" alt="lokzeki@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/lokzeki"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
-**Player 1.** I study at **Fontys University of Applied Sciences** in Eindhoven, on the **Data & AI** track. I'm into machine learning, full-stack development and backend architecture — layered, clean, hexagonal, domain-driven design, SOLID. Open to internships in software engineering & ML.
+I study at **Fontys University of Applied Sciences** in Eindhoven, on the **Data & AI** track. I'm into machine learning, full-stack development and backend architecture — layered, clean, hexagonal, domain-driven design, SOLID. Open to internships in software engineering & ML.
 
-**Now playing:** Building a reinforcement learning model that detects prompt injections, and an AI code review GitHub App.
+Building a reinforcement learning model that detects prompt injections.
 
 #### Scoreboard
 
@@ -37,12 +37,15 @@
 
 #### The ghosts
 
+- **[CARVEXA-BACKEND](https://github.com/Kamiwaza1/CARVEXA-BACKEND)** · Carvexa: used-car price estimator for the Netherlands — Marktplaats scrapers, a random forest price model and a layered FastAPI backend  
+  <sub>Python · Jupyter Notebook</sub>
+- **[CARVEXA-FRONTEND](https://github.com/Kamiwaza1/CARVEXA-FRONTEND)** · Carvexa: Next.js web app for the car price estimator  
+  <sub>TypeScript</sub>
 - **[fitnessappfrontend](https://github.com/Kamiwaza1/fitnessappfrontend)** · Darklift project frontend repo  
   <sub>JavaScript</sub>
 - **[fitnessappbackend](https://github.com/Kamiwaza1/fitnessappbackend)** · DarkLift: Spring Boot REST and WebSocket backend for a fitness tracking app  
   <sub>Java</sub>
 
-**Power-ups:** Java · JavaScript · Python · PLpgSQL · HTML · CSS
 
 #### Tech Stack
 

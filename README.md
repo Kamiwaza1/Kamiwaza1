@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=620&lines=Full-stack+developer;Machine+learning+student+at+Fontys;Building+an+AI+code+review+bot;Training+a+reinforcement+learning+trading+agent;Open+to+internship+opportunities" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=620&lines=Full-stack+developer;Machine+learning+student+at+Fontys;Building+an+AI+code+review+bot;Training+an+RL+model+to+detect+prompt+injections;Open+to+internship+opportunities" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 I am a software development and machine learning student at **Fontys University of Applied Sciences** in Eindhoven, following the **Data & AI** track. I enjoy building full-stack applications and applying machine learning to real problems, from backend APIs to trained models.
 
-- **Currently building:** an AI code review GitHub App and a reinforcement learning trading agent
+- **Currently building:** an AI code review GitHub App and a reinforcement learning model that detects prompt injections
 - **Interested in:** machine learning, backend architecture (layered, DDD, SOLID) and game development in Unity
 - **Looking for:** an internship in software engineering or machine learning
 - **Based in:** Venray, the Netherlands
@@ -28,7 +28,7 @@ I am a software development and machine learning student at **Fontys University 
 |---|---|---|
 | **AI Code Review Bot** | GitHub App that automatically reviews pull requests via the GitHub Review API | Python, FastAPI, MongoDB |
 | **Fitness App** | Full-stack fitness app: browse exercises with previews (open-source exercise API), assign workouts, and track nutrition and calories with a self-hosted food database | Java, Spring Boot, React |
-| **RL Trading Agent** | Reinforcement learning agent that learns buy, sell and hold decisions on crypto data | Python, PyTorch |
+| **Prompt Injection Detector** | Reinforcement learning model that detects prompt injection attacks on LLM applications | Python, Reinforcement Learning |
 | **IBCS Dashboard Analyzer** | Group project: AI that detects IBCS compliance in data visualizations | Python, ML |
 | **[Portfolio](https://lokzeki.dev)** | Personal website with project demos | React, TypeScript |
 

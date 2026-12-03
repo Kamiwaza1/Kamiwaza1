@@ -16,8 +16,8 @@
 
 I am a software development and machine learning student at **Fontys University of Applied Sciences** in Eindhoven, following the **Data & AI** track. I enjoy building full-stack applications and applying machine learning to real problems, from backend APIs to trained models.
 
-- **Currently building:** an AI code review GitHub App and a reinforcement learning model that detects prompt injections
-- **Interested in:** machine learning, backend architecture (layered, DDD, SOLID) and game development in Unity
+- **Currently building:** Reinforcement learning model that detects prompt injections
+- **Interested in:** machine learning, full stack development, backend architecture (layered, clean , hexagon,  Domain driven design, SOLID) 
 - **Looking for:** an internship in software engineering or machine learning
 - **Based in:** Venray, the Netherlands
 

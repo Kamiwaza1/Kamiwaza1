@@ -8,9 +8,9 @@
 <p align="center"><b>Zeki Lök</b> · Full-stack &amp; ML · Software developer and machine learning student. I build full-stack apps and train models that solve real problems.</p>
 <p align="center"><a href="https://lokzeki.dev/"><img src="./assets/links/website.svg" alt="lokzeki.dev" height="28"></a> <a href="mailto:lokzeki@gmail.com"><img src="./assets/links/email.svg" alt="lokzeki@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/lokzeki"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
-**Player 1.** I study at **Fontys University of Applied Sciences** in Eindhoven, on the **Data & AI** track. I'm into machine learning, full-stack development and backend architecture — layered, clean, hexagonal, domain-driven design, SOLID. Open to internships in software engineering & ML.
+I study at **Fontys University of Applied Sciences** in Eindhoven, on the **Data & AI** track. I'm into machine learning, full-stack development and backend architecture — layered, clean, hexagonal, domain-driven design, SOLID. Open to internships in software engineering & ML.
 
-**Now playing:** Building a reinforcement learning model that detects prompt injections, and an AI code review GitHub App.
+Building a reinforcement learning model that detects prompt injections.
 
 #### Scoreboard
 
@@ -37,16 +37,14 @@
 
 #### The ghosts
 
-- **[CARVEXA-FRONTEND](https://github.com/Kamiwaza1/CARVEXA-FRONTEND)**  
-  <sub>TypeScript</sub>
-- **[CARVEXA-BACKEND](https://github.com/Kamiwaza1/CARVEXA-BACKEND)**  
-  <sub>Jupyter Notebook</sub>
-- **[fitnessappfrontend](https://github.com/Kamiwaza1/fitnessappfrontend)** · Darklift project frontend repo  
-  <sub>JavaScript</sub>
-- **[fitnessappbackend](https://github.com/Kamiwaza1/fitnessappbackend)** · DarkLift: Spring Boot REST and WebSocket backend for a fitness tracking app  
-  <sub>Java</sub>
-
-**Power-ups:** Jupyter Notebook · HTML · Java · JavaScript · Python · TypeScript
+- **[CARVEXA-BACKEND](https://github.com/Kamiwaza1/CARVEXA-BACKEND)** · **Carvexa** estimates used-car prices in the Netherlands. Scrapers collect Marktplaats.nl listings, and random forest, gradient boosting and KNN models are trained on them. A FastAPI service, layered per domain, serves price estimates with a price range, reliability warnings and the attributes that pushed the price up (Shapley values). Every estimate is saved to PostgreSQL.  
+  <sub>Python · FastAPI · scikit-learn · SQLAlchemy · PostgreSQL · Docker</sub>
+- **[CARVEXA-FRONTEND](https://github.com/Kamiwaza1/CARVEXA-FRONTEND)** · Web app for Carvexa. Enter a car's details or paste a Marktplaats or AutoScout24 link and see an estimated price on a price-range gauge, with what drives the price up and how a listing's asking price compares. You can also browse past estimates and export a result card.  
+  <sub>TypeScript · Next.js 16 · React 19</sub>
+- **[fitnessappbackend](https://github.com/Kamiwaza1/fitnessappbackend)** · **DarkLift** backend: a Spring Boot REST and WebSocket API for a fitness tracking app. It covers JWT cookie auth with CSRF protection and password reset, workout planning and history, progress analytics and rule-based workout recommendations. Nutrition uses the Open Food Facts search and the exercise library comes from wger, cached in Redis. Live workout rooms have real-time chat stored in MongoDB.  
+  <sub>Java 21 · Spring Boot 4 · PostgreSQL · MongoDB · Redis · Flyway · Testcontainers · Docker</sub>
+- **[fitnessappfrontend](https://github.com/Kamiwaza1/fitnessappfrontend)** · **DarkLift** web client. The dashboard shows calorie and protein rings and weekly charts. You can plan workouts, log active sessions with a rest timer and join live workouts with a room code to train together. It also has a nutrition diary, an exercise library, progress insights and web push notifications.  
+  <sub>Next.js · React 19 · Tailwind CSS · shadcn/ui · Recharts · STOMP/WebSocket · Cypress</sub>
 
 #### Tech Stack
 
